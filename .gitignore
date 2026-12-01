@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+.aws-sam/
+
+# Environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# SAM build
+packaged.yaml
+deploy.zip
+
+# Removed legacy web folder
+web/
+
+# Frontend build output
+frontend/dist/
+frontend/dist.zip
